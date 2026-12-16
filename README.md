@@ -96,3 +96,5 @@ MIT. © 2026 Hollowbit Studio.
 ---
 
 <p align="center"><sub>If Fuseduo made something click for you, a ⭐ helps other people find it.</sub></p>
+
+Also from the maker: [Mendrail](https://mendrail.com/check), a free break test for apps built with AI tools.
